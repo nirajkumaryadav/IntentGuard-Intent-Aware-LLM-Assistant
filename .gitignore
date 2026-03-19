@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+index.faiss
+memory_index.faiss
+flagged_queries.db
+__MACOSX/
